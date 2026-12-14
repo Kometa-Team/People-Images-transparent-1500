@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - G (501 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - G (502 Images)
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G-Eazy.png)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G.%20D.%20Spradlin.png)
@@ -373,6 +373,7 @@
 * [Goro Inagaki](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Goro%20Inagaki.png)
 * [Goro Miyazaki](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Goro%20Miyazaki.png)
 * [Gottfried John](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Gottfried%20John.png)
+* [Gottfried Kolditz](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Gottfried%20Kolditz.png)
 * [Govinda](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Govinda.png)
 * [Govindan Kutty](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Govindan%20Kutty.png)
 * [Grace Dove](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Grace%20Dove.png)
