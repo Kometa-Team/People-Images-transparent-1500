@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - V (179 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - V (181 Images)
 
 * [V.J. Foster](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/V.J.%20Foster.png)
 * [Vadivelu](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vadivelu.png)
@@ -10,6 +10,7 @@
 * [Valentina Bellè](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valentina%20Bell%C3%A8.png)
 * [Valentina Cervi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valentina%20Cervi.png)
 * [Valentina Cortese](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valentina%20Cortese.png)
+* [Valentino Picone](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valentino%20Picone.png)
 * [Valeria Bruni Tedeschi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valeria%20Bruni%20Tedeschi.png)
 * [Valeria Golino](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valeria%20Golino.png)
 * [Valeria Nemchenko](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Valeria%20Nemchenko.png)
@@ -137,6 +138,7 @@
 * [Vincenzo Cerami](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vincenzo%20Cerami.png)
 * [Vineet Kumar Singh](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vineet%20Kumar%20Singh.png)
 * [Vineeth Vasudevan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vineeth%20Vasudevan.png)
+* [Vinessa Shaw](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vinessa%20Shaw.png)
 * [Vinette Robinson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vinette%20Robinson.png)
 * [Ving Rhames](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Ving%20Rhames.png)
 * [Vinnie Bennett](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/V/Images/Vinnie%20Bennett.png)

@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - Q (17 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - Q (18 Images)
 
 * [Qi Sijun](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Qi%20Sijun.png)
 * [Qi Tianqing](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Qi%20Tianqing.png)
@@ -13,6 +13,7 @@
 * [Quim Gutiérrez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quim%20Guti%C3%A9rrez.png)
 * [Quincy Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quincy%20Jones.png)
 * [Quinn Duffy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quinn%20Duffy.png)
+* [Quinn Shephard](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quinn%20Shephard.png)
 * [Quinta Brunson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quinta%20Brunson.png)
 * [Quinten Tarantino](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quinten%20Tarantino.png)
 * [Quinton Jackson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Q/Images/Quinton%20Jackson.png)

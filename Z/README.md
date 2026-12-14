@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - Z (105 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - Z (108 Images)
 
 * [Zac Efron](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zac%20Efron.png)
 * [Zach Baylin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zach%20Baylin.png)
@@ -52,9 +52,12 @@
 * [Zenobia Shroff](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zenobia%20Shroff.png)
 * [Zeynep Atılgan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zeynep%20At%C4%B1lgan.png)
 * [Zhang Fengyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Fengyi.png)
+* [Zhang Fuzheng](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Fuzheng.png)
 * [Zhang Jiayi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Jiayi.png)
+* [Zhang Jie](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Jie.png)
 * [Zhang Jingyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Jingyi.png)
 * [Zhang Linghe](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Linghe.png)
+* [Zhang Meng](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Meng.png)
 * [Zhang Miaoyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Miaoyi.png)
 * [Zhang Ruonan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Ruonan.png)
 * [Zhang Ruoyun](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zhang%20Ruoyun.png)

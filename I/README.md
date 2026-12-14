@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - I (196 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - I (198 Images)
 
 * [I. A. L. Diamond](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/I.%20A.%20L.%20Diamond.png)
 * [IRENE](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/IRENE.png)
@@ -44,6 +44,7 @@
 * [Ibrahima Gueye](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ibrahima%20Gueye.png)
 * [Ice Cube](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ice%20Cube.png)
 * [Ice-T](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ice-T.png)
+* [Ichiro Nagai](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ichiro%20Nagai.png)
 * [Ichirō Ryūzaki](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ichir%C5%8D%20Ry%C5%ABzaki.png)
 * [Ichirō Zaitsu](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ichir%C5%8D%20Zaitsu.png)
 * [Ida Galli](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ida%20Galli.png)
@@ -53,6 +54,7 @@
 * [Ido Mor](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ido%20Mor.png)
 * [Ido Mosseri](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ido%20Mosseri.png)
 * [Idris Elba](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Idris%20Elba.png)
+* [Iemasa Kayumi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Iemasa%20Kayumi.png)
 * [Iggy Pop](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Iggy%20Pop.png)
 * [Ignacio Serricchio](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Ignacio%20Serricchio.png)
 * [Igor Jijikine](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Igor%20Jijikine.png)

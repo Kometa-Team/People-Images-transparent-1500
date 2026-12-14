@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - X (23 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - X (24 Images)
 
 * [X Mayo](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/X%20Mayo.png)
 * [Xander Berkeley](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xander%20Berkeley.png)
@@ -10,6 +10,7 @@
 * [Xi Jinping](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xi%20Jinping.png)
 * [Xiao Shenyang](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xiao%20Shenyang.png)
 * [Xiao Shunyao](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xiao%20Shunyao.png)
+* [Xiao Tianren](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xiao%20Tianren.png)
 * [Xiao Zhan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xiao%20Zhan.png)
 * [Xie Miao](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Xie%20Miao.png)
 * [Ximena Rubio](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/X/Images/Ximena%20Rubio.png)
