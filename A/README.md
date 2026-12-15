@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - A (1311 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - A (1312 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A%20Martinez.png)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A.%20Edward%20Sutherland.png)
@@ -301,6 +301,7 @@
 * [Alan Cumming](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20Cumming.png)
 * [Alan Dale](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20Dale.png)
 * [Alan Davies](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20Davies.png)
+* [Alan Hale](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20Hale.png)
 * [Alan Heckner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20Heckner.png)
 * [Alan Howard](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20Howard.png)
 * [Alan J. Pakula](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alan%20J.%20Pakula.png)

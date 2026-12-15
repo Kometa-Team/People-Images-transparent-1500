@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - G (502 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - G (503 Images)
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G-Eazy.png)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G.%20D.%20Spradlin.png)
@@ -302,6 +302,7 @@
 * [Giorgio Cantarini](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giorgio%20Cantarini.png)
 * [Giorgio Colangeli](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giorgio%20Colangeli.png)
 * [Giorgio Diritti](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giorgio%20Diritti.png)
+* [Giovanna Cremonezi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giovanna%20Cremonezi.png)
 * [Giovanna Ralli](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giovanna%20Ralli.png)
 * [Giovanni Fusco](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giovanni%20Fusco.png)
 * [Giovanni Lombardo Radice](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giovanni%20Lombardo%20Radice.png)
