@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - M (1463 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - M (1464 Images)
 
 * [M'laah Kaur Singh](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/M%27laah%20Kaur%20Singh.png)
 * [M. Emmet Walsh](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/M.%20Emmet%20Walsh.png)
@@ -1208,6 +1208,7 @@
 * [Mike Elliott](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Elliott.png)
 * [Mike Epps](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Epps.png)
 * [Mike Faist](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Faist.png)
+* [Mike Figgis](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Figgis.png)
 * [Mike Flanagan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Flanagan.png)
 * [Mike Goodwin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Goodwin.png)
 * [Mike Grady](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/M/Images/Mike%20Grady.png)

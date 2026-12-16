@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - W (277 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - W (278 Images)
 
 * [W. Bruce Cameron](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/W.%20Bruce%20Cameron.png)
 * [W. Earl Brown](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/W.%20Earl%20Brown.png)
@@ -266,6 +266,7 @@
 * [Wu Chia-Hsiang](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Chia-Hsiang.png)
 * [Wu Jing](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Jing.png)
 * [Wu Jinyan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Jinyan.png)
+* [Wu Ma](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Ma.png)
 * [Wu Xiubo](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Xiubo.png)
 * [Wu Xuanyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Xuanyi.png)
 * [Wu Yue](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Yue.png)
