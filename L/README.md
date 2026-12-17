@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - L (724 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - L (725 Images)
 
 * [L. Q. Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/L.%20Q.%20Jones.png)
 * [L. Scott Caldwell](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/L.%20Scott%20Caldwell.png)
@@ -224,6 +224,7 @@
 * [Lee Roy Reams](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Roy%20Reams.png)
 * [Lee Sang-hee](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Sang-hee.png)
 * [Lee Sang-yi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Sang-yi.png)
+* [Lee Seung-gi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Seung-gi.png)
 * [Lee Seung-joon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Seung-joon.png)
 * [Lee Seung-jun](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Seung-jun.png)
 * [Lee Si-eon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lee%20Si-eon.png)

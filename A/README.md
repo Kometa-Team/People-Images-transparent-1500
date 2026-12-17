@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - A (1315 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - A (1317 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A%20Martinez.png)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A.%20Edward%20Sutherland.png)
@@ -282,6 +282,7 @@
 * [Al Pitcher](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Al%20Pitcher.png)
 * [Al Roberts](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Al%20Roberts.png)
 * [Al Rodrigo](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Al%20Rodrigo.png)
+* [Al St. John](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Al%20St.%20John.png)
 * [Alaa Safi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alaa%20Safi.png)
 * [Alain Chabat](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alain%20Chabat.png)
 * [Alain Delon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alain%20Delon.png)
@@ -1294,6 +1295,7 @@
 * [Ayana Tsubaki](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayana%20Tsubaki.png)
 * [Ayane Sakura](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayane%20Sakura.png)
 * [Ayanna Misola](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayanna%20Misola.png)
+* [Aybüke Pusat](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayb%C3%BCke%20Pusat.png)
 * [Ayden Mayeri](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayden%20Mayeri.png)
 * [Ayesha Dharker](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayesha%20Dharker.png)
 * [Ayesha Takia](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ayesha%20Takia.png)

@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - H (448 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - H (450 Images)
 
 * [H. C. Potter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/H.%20C.%20Potter.png)
 * [H. G. Wells](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/H.%20G.%20Wells.png)
@@ -220,6 +220,7 @@
 * [Helen Mirren](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helen%20Mirren.png)
 * [Helen Sadler](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helen%20Sadler.png)
 * [Helena Bonham Carter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helena%20Bonham%20Carter.png)
+* [Helena Law Lan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helena%20Law%20Lan.png)
 * [Helena Mattsson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helena%20Mattsson.png)
 * [Helin Elveren](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helin%20Elveren.png)
 * [Helle Fagralid](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Helle%20Fagralid.png)
@@ -233,6 +234,7 @@
 * [Henri-Georges Clouzot](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henri-Georges%20Clouzot.png)
 * [Henrik Kalmet](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henrik%20Kalmet.png)
 * [Henry Bergman](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henry%20Bergman.png)
+* [Henry Brandon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henry%20Brandon.png)
 * [Henry Cavill](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henry%20Cavill.png)
 * [Henry Czerny](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henry%20Czerny.png)
 * [Henry Fonda](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Henry%20Fonda.png)
