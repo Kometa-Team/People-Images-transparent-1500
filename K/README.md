@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - K (814 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - K (815 Images)
 
 * [K Raghavendra Rao](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%20Raghavendra%20Rao.png)
 * [K. S. Ravikumar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K.%20S.%20Ravikumar.png)
@@ -708,6 +708,7 @@
 * [Kouta Nomura](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Kouta%20Nomura.png)
 * [Koyama Rikiya](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koyama%20Rikiya.png)
 * [Koyasu Takehito](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koyasu%20Takehito.png)
+* [Koyoharu Gotouge](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koyoharu%20Gotouge.png)
 * [Koyu Rankin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koyu%20Rankin.png)
 * [Koyuki](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koyuki.png)
 * [Kozue Tanaka](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Kozue%20Tanaka.png)

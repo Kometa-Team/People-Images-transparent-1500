@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - H (452 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - H (453 Images)
 
 * [H. C. Potter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/H.%20C.%20Potter.png)
 * [H. G. Wells](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/H.%20G.%20Wells.png)
@@ -187,6 +187,7 @@
 * [Hayley Marie Norman](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hayley%20Marie%20Norman.png)
 * [Hayley Mills](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hayley%20Mills.png)
 * [Hayley Squires](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hayley%20Squires.png)
+* [He Jianze](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/He%20Jianze.png)
 * [He Ruixian](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/He%20Ruixian.png)
 * [He Yu](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/He%20Yu.png)
 * [Heath Ledger](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Heath%20Ledger.png)

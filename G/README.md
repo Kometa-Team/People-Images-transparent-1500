@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - G (504 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - G (505 Images)
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G-Eazy.png)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G.%20D.%20Spradlin.png)
@@ -130,6 +130,7 @@
 * [Genevieve Buechner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Genevieve%20Buechner.png)
 * [Genevieve O'Reilly](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Genevieve%20O%27Reilly.png)
 * [Genevieve Padalecki](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Genevieve%20Padalecki.png)
+* [Geneviève Bujold](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Genevi%C3%A8ve%20Bujold.png)
 * [Geneviève Lemon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Genevi%C3%A8ve%20Lemon.png)
 * [Genki Kawamura](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Genki%20Kawamura.png)
 * [Gennaro Nunziante](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Gennaro%20Nunziante.png)

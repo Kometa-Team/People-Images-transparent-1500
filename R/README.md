@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - R (955 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - R (956 Images)
 
 * [R. Lee Ermey](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/R.%20Lee%20Ermey.png)
 * [R. Madhavan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/R.%20Madhavan.png)
@@ -93,6 +93,7 @@
 * [Ram Charan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Ram%20Charan.png)
 * [Ram Gopal Varma](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Ram%20Gopal%20Varma.png)
 * [Raman Hui Shing-Ngai](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Raman%20Hui%20Shing-Ngai.png)
+* [Ramazan Emeev](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Ramazan%20Emeev.png)
 * [Rami Malek](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rami%20Malek.png)
 * [Ramin Bahrani](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Ramin%20Bahrani.png)
 * [Ramin Karimloo](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Ramin%20Karimloo.png)
