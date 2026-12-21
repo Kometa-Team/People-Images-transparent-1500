@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - C (963 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - C (965 Images)
 
 * [C. Robert Cargill](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/C.%20Robert%20Cargill.png)
 * [C. S. Forester](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/C.%20S.%20Forester.png)
@@ -82,6 +82,7 @@
 * [Carl Lundstedt](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carl%20Lundstedt.png)
 * [Carl Reiner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carl%20Reiner.png)
 * [Carl Sagan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carl%20Sagan.png)
+* [Carl Switzer](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carl%20Switzer.png)
 * [Carl Theodor Dreyer](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carl%20Theodor%20Dreyer.png)
 * [Carl Weathers](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carl%20Weathers.png)
 * [Carla Benedetti](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Carla%20Benedetti.png)
@@ -717,6 +718,7 @@
 * [Claire Parker](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Claire%20Parker.png)
 * [Claire Skinner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Claire%20Skinner.png)
 * [Clancy Brown](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Clancy%20Brown.png)
+* [Clara Blandick](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Clara%20Blandick.png)
 * [Clara Kushnir](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Clara%20Kushnir.png)
 * [Clara Lee](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Clara%20Lee.png)
 * [Clara Rosager](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Clara%20Rosager.png)

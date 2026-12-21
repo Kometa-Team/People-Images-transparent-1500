@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - D (918 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - D (920 Images)
 
 * [D'Arcy Carden](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/D%27Arcy%20Carden.png)
 * [D'Mile](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/D%27Mile.png)
@@ -583,6 +583,7 @@
 * [Deng Lun](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Deng%20Lun.png)
 * [Deng Yuting](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Deng%20Yuting.png)
 * [Denholm Elliott](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Denholm%20Elliott.png)
+* [Denice Zamboanga](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Denice%20Zamboanga.png)
 * [Denis Khoroshko](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Denis%20Khoroshko.png)
 * [Denis Lawson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Denis%20Lawson.png)
 * [Denis Leary](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Denis%20Leary.png)
@@ -875,6 +876,7 @@
 * [Drew Ray Tanner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Drew%20Ray%20Tanner.png)
 * [Drew Starkey](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Drew%20Starkey.png)
 * [Drew Tanner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Drew%20Tanner.png)
+* [Drex Zamboanga](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Drex%20Zamboanga.png)
 * [Dua Lipa](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Dua%20Lipa.png)
 * [Duane Henry](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Duane%20Henry.png)
 * [Dub Taylor](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Dub%20Taylor.png)

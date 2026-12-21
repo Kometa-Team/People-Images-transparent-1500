@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - N (441 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - N (442 Images)
 
 * [N. Linguswamy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/N.%20Linguswamy.png)
 * [N.T. Rama Rao Jr.](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/N.T.%20Rama%20Rao%20Jr..png)
@@ -424,6 +424,7 @@
 * [Norman Reilly Raine](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Norman%20Reilly%20Raine.png)
 * [Norman Taurog](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Norman%20Taurog.png)
 * [Norman Tokar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Norman%20Tokar.png)
+* [Norman Willis](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Norman%20Willis.png)
 * [Norman Z. McLeod](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Norman%20Z.%20McLeod.png)
 * [Noshir Dalal](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Noshir%20Dalal.png)
 * [Noto Mamiko](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Noto%20Mamiko.png)

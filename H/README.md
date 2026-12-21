@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - H (450 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - H (452 Images)
 
 * [H. C. Potter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/H.%20C.%20Potter.png)
 * [H. G. Wells](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/H.%20G.%20Wells.png)
@@ -59,6 +59,7 @@
 * [Hanazawa Kana](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hanazawa%20Kana.png)
 * [Hande Erçel](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hande%20Er%C3%A7el.png)
 * [Hank Azaria](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hank%20Azaria.png)
+* [Hank Bell](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hank%20Bell.png)
 * [Hank Worden](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hank%20Worden.png)
 * [Hanna Hall](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hanna%20Hall.png)
 * [Hannah Berner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hannah%20Berner.png)
@@ -287,6 +288,7 @@
 * [Hideo Oguni](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hideo%20Oguni.png)
 * [Hideshi Hino](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hideshi%20Hino.png)
 * [Hidetoshi Nishijima](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hidetoshi%20Nishijima.png)
+* [Hika Tsukishiro](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hika%20Tsukishiro.png)
 * [Hikari Kabashima](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hikari%20Kabashima.png)
 * [Hikari Mitsushima](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hikari%20Mitsushima.png)
 * [Hikaru Kondô](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/H/Images/Hikaru%20Kond%C3%B4.png)

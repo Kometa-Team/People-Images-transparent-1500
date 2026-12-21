@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - T (777 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - T (778 Images)
 
 * [T Bone Burnett](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/T%20Bone%20Burnett.png)
 * [T'Nia Miller](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/T%27Nia%20Miller.png)
@@ -701,6 +701,7 @@
 * [Travis Pastrana](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Travis%20Pastrana.png)
 * [Travis Quentin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Travis%20Quentin.png)
 * [Travis Taylor](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Travis%20Taylor.png)
+* [Travis Tedford](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Travis%20Tedford.png)
 * [Travis Van Winkle](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Travis%20Van%20Winkle.png)
 * [Travis Willingham](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Travis%20Willingham.png)
 * [Treat Williams](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Treat%20Williams.png)
