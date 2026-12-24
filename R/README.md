@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - R (956 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - R (957 Images)
 
 * [R. Lee Ermey](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/R.%20Lee%20Ermey.png)
 * [R. Madhavan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/R.%20Madhavan.png)
@@ -667,6 +667,7 @@
 * [Rodney Cook](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodney%20Cook.png)
 * [Rodney Dangerfield](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodney%20Dangerfield.png)
 * [Rodney Rothman](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodney%20Rothman.png)
+* [Rodrigo Andreatto](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodrigo%20Andreatto.png)
 * [Rodrigo Santoro](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodrigo%20Santoro.png)
 * [Rodrigo Sorogoyen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodrigo%20Sorogoyen.png)
 * [Rodrigo Teixeira](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/R/Images/Rodrigo%20Teixeira.png)

@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - A (1318 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - A (1319 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A%20Martinez.png)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A.%20Edward%20Sutherland.png)
@@ -1172,6 +1172,7 @@
 * [Arun Bali](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Arun%20Bali.png)
 * [Arunoday Singh](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Arunoday%20Singh.png)
 * [Arya](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Arya.png)
+* [Aryan Varma](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Aryan%20Varma.png)
 * [Asa Butterfield](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Asa%20Butterfield.png)
 * [Asaki Yuikawa](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Asaki%20Yuikawa.png)
 * [Asami Kanno](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Asami%20Kanno.png)

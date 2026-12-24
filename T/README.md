@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - T (778 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - T (780 Images)
 
 * [T Bone Burnett](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/T%20Bone%20Burnett.png)
 * [T'Nia Miller](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/T%27Nia%20Miller.png)
@@ -269,6 +269,7 @@
 * [Theo Von](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Theo%20Von.png)
 * [Theodora Miranne](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Theodora%20Miranne.png)
 * [Theodore von Eltz](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Theodore%20von%20Eltz.png)
+* [Theofania Papathoma](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Theofania%20Papathoma.png)
 * [Theresa Randle](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Theresa%20Randle.png)
 * [Theresa Rebeck](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Theresa%20Rebeck.png)
 * [Thiago Martins](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Thiago%20Martins.png)
@@ -341,6 +342,7 @@
 * [Tika Sumpter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tika%20Sumpter.png)
 * [Til Schweiger](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Til%20Schweiger.png)
 * [Tilda Swinton](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tilda%20Swinton.png)
+* [Tillaghozel Geldyeva](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tillaghozel%20Geldyeva.png)
 * [Tim Allen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tim%20Allen.png)
 * [Tim Bagley](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tim%20Bagley.png)
 * [Tim Baltz](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tim%20Baltz.png)

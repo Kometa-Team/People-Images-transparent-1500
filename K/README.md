@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - K (815 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - K (816 Images)
 
 * [K Raghavendra Rao](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%20Raghavendra%20Rao.png)
 * [K. S. Ravikumar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K.%20S.%20Ravikumar.png)
@@ -692,6 +692,7 @@
 * [Konosuke Uda](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Konosuke%20Uda.png)
 * [Konstantin Adaev](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Konstantin%20Adaev.png)
 * [Konstantin Bronzit](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Konstantin%20Bronzit.png)
+* [Konstantinos Elmatzioglou](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Konstantinos%20Elmatzioglou.png)
 * [Koo Kyo-hwan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koo%20Kyo-hwan.png)
 * [Koratala Siva](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Koratala%20Siva.png)
 * [Kori Rae](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Kori%20Rae.png)

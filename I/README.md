@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - I (198 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - I (199 Images)
 
 * [I. A. L. Diamond](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/I.%20A.%20L.%20Diamond.png)
 * [IRENE](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/IRENE.png)
@@ -86,6 +86,7 @@
 * [Imelda Staunton](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Imelda%20Staunton.png)
 * [Imogen Millais Scott](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Imogen%20Millais%20Scott.png)
 * [Imogen Poots](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Imogen%20Poots.png)
+* [Imre Soós](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Imre%20So%C3%B3s.png)
 * [Inbar Lavi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Inbar%20Lavi.png)
 * [Inde Navarrette](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Inde%20Navarrette.png)
 * [Indie DesRoches](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/I/Images/Indie%20DesRoches.png)
