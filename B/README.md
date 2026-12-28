@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - B (751 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - B (752 Images)
 
 * [B.F. Blinn](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/B.F.%20Blinn.png)
 * [B.J. Penn](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/B.J.%20Penn.png)
@@ -437,6 +437,7 @@
 * [Bonnie Morgan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bonnie%20Morgan.png)
 * [Bonnie Poe](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bonnie%20Poe.png)
 * [Bonnie Wright](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bonnie%20Wright.png)
+* [Boots Southerland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Boots%20Southerland.png)
 * [Bora Dağtekin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bora%20Da%C4%9Ftekin.png)
 * [Borden Chase](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Borden%20Chase.png)
 * [Boris Barnet](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Boris%20Barnet.png)

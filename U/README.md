@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - U (38 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - U (39 Images)
 
 * [Uchida Maaya](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Uchida%20Maaya.png)
 * [Uchida Yuuma](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Uchida%20Yuuma.png)
@@ -13,6 +13,7 @@
 * [Ui Mihara](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Ui%20Mihara.png)
 * [Ukweli Roach](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Ukweli%20Roach.png)
 * [Uli Edel](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Uli%20Edel.png)
+* [Uli Latukefu](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Uli%20Latukefu.png)
 * [Ulrich Noethen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Ulrich%20Noethen.png)
 * [Ulrich Seidl](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Ulrich%20Seidl.png)
 * [Ulrich Thomsen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/U/Images/Ulrich%20Thomsen.png)

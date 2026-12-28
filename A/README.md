@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - A (1321 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - A (1322 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A%20Martinez.png)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A.%20Edward%20Sutherland.png)
@@ -330,6 +330,7 @@
 * [Alaqua Cox](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alaqua%20Cox.png)
 * [Alastair Fothergill](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alastair%20Fothergill.png)
 * [Alastair Mackenzie](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alastair%20Mackenzie.png)
+* [Alastair Stout](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alastair%20Stout.png)
 * [Alba Flores](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alba%20Flores.png)
 * [Alba Rohrwacher](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alba%20Rohrwacher.png)
 * [Albano Jerónimo](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Albano%20Jer%C3%B3nimo.png)

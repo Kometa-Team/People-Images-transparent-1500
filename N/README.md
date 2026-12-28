@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - N (444 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - N (445 Images)
 
 * [N. Linguswamy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/N.%20Linguswamy.png)
 * [N.T. Rama Rao Jr.](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/N.T.%20Rama%20Rao%20Jr..png)
@@ -310,6 +310,7 @@
 * [Nicole Wallace](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nicole%20Wallace.png)
 * [Nicoletta Braschi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nicoletta%20Braschi.png)
 * [Nicolette Robinson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nicolette%20Robinson.png)
+* [Nicolette Scorsese](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nicolette%20Scorsese.png)
 * [Niecy Nash](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Niecy%20Nash.png)
 * [Nieves Navarro](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nieves%20Navarro.png)
 * [Nigel Bruce](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nigel%20Bruce.png)

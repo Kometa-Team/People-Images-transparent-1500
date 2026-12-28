@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - T (782 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - T (783 Images)
 
 * [T Bone Burnett](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/T%20Bone%20Burnett.png)
 * [T'Nia Miller](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/T%27Nia%20Miller.png)
@@ -544,6 +544,7 @@
 * [Tom Turner](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Turner.png)
 * [Tom Tykwer](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Tykwer.png)
 * [Tom Vaughan-Lawlor](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Vaughan-Lawlor.png)
+* [Tom Waits](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Waits.png)
 * [Tom Walker](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Walker.png)
 * [Tom Ward](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Ward.png)
 * [Tom Welland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/T/Images/Tom%20Welland.png)

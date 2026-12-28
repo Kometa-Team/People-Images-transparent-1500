@@ -1,8 +1,9 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - P (601 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - P (602 Images)
 
 * [P. D. James](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/P.%20D.%20James.png)
 * [P.H. Moriarty](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/P.H.%20Moriarty.png)
 * [P.J. Byrne](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/P.J.%20Byrne.png)
+* [Paapa Essiedu](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paapa%20Essiedu.png)
 * [Pablo Derqui](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Pablo%20Derqui.png)
 * [Pablo Escobar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Pablo%20Escobar.png)
 * [Pablo Francisco](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Pablo%20Francisco.png)

@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - J (1870 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - J (1871 Images)
 
 * [J'Dvonte](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/J%27Dvonte.png)
 * [J. A. Bayona](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/J.%20A.%20Bayona.png)
@@ -363,6 +363,7 @@
 * [Janet Healy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Janet%20Healy.png)
 * [Janet Leigh](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Janet%20Leigh.png)
 * [Janet McTeer](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Janet%20McTeer.png)
+* [Jang Dong-ju](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Jang%20Dong-ju.png)
 * [Jang Dong-yoon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Jang%20Dong-yoon.png)
 * [Jang Hoon](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Jang%20Hoon.png)
 * [Jang Hye-jin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Jang%20Hye-jin.png)

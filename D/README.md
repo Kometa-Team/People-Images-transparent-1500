@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - D (923 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - D (925 Images)
 
 * [D'Arcy Carden](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/D%27Arcy%20Carden.png)
 * [D'Mile](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/D%27Mile.png)
@@ -174,6 +174,7 @@
 * [Daniel Radcliffe](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Radcliffe.png)
 * [Daniel Rappaport](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Rappaport.png)
 * [Daniel Richter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Richter.png)
+* [Daniel Rigby](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Rigby.png)
 * [Daniel Riordan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Riordan.png)
 * [Daniel Ryan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Ryan.png)
 * [Daniel Salyers](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/Daniel%20Salyers.png)
@@ -484,6 +485,7 @@
 * [David Tennant](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Tennant.png)
 * [David Thewlis](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Thewlis.png)
 * [David Thomas Newman](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Thomas%20Newman.png)
+* [David Threlfall](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Threlfall.png)
 * [David Twohy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Twohy.png)
 * [David Valdes](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Valdes.png)
 * [David Van Horn](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/D/Images/David%20Van%20Horn.png)

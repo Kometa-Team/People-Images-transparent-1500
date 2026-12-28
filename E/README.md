@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - E (547 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - E (548 Images)
 
 * [E. G. Daily](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/E.%20G.%20Daily.png)
 * [E.G. Marshall](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/E.G.%20Marshall.png)
@@ -206,6 +206,7 @@
 * [Ellen DeGeneres](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20DeGeneres.png)
 * [Ellen Dubin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20Dubin.png)
 * [Ellen Greene](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20Greene.png)
+* [Ellen Hamilton Latzen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20Hamilton%20Latzen.png)
 * [Ellen Hillingsø](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20Hillings%C3%B8.png)
 * [Ellen Hollman](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20Hollman.png)
 * [Ellen Pompeo](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/E/Images/Ellen%20Pompeo.png)
