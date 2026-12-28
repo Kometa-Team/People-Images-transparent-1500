@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - B (750 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - B (751 Images)
 
 * [B.F. Blinn](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/B.F.%20Blinn.png)
 * [B.J. Penn](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/B.J.%20Penn.png)
@@ -117,6 +117,7 @@
 * [Becky Ann Baker](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Becky%20Ann%20Baker.png)
 * [Becky Wahlstrom](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Becky%20Wahlstrom.png)
 * [Bee Duffell](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bee%20Duffell.png)
+* [Bel Powley](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bel%20Powley.png)
 * [Bela Lugosi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Bela%20Lugosi.png)
 * [Belinda McClory](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Belinda%20McClory.png)
 * [Belinda Stewart-Wilson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/B/Images/Belinda%20Stewart-Wilson.png)

@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - G (505 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - G (506 Images)
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G-Eazy.png)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/G.%20D.%20Spradlin.png)
@@ -298,6 +298,7 @@
 * [Ginger Rogers](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Ginger%20Rogers.png)
 * [Ginnifer Goodwin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Ginnifer%20Goodwin.png)
 * [Gino Corrado](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Gino%20Corrado.png)
+* [Gints Zilbalodis](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Gints%20Zilbalodis.png)
 * [Gioia Scola](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Gioia%20Scola.png)
 * [Giorgia Whigham](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giorgia%20Whigham.png)
 * [Giorgio A. Tsoukalos](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/G/Images/Giorgio%20A.%20Tsoukalos.png)

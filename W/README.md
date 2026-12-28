@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - W (278 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - W (280 Images)
 
 * [W. Bruce Cameron](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/W.%20Bruce%20Cameron.png)
 * [W. Earl Brown](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/W.%20Earl%20Brown.png)
@@ -142,6 +142,7 @@
 * [Will Merrick](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Merrick.png)
 * [Will Patton](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Patton.png)
 * [Will Poulter](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Poulter.png)
+* [Will Price](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Price.png)
 * [Will Pullen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Pullen.png)
 * [Will Ropp](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Ropp.png)
 * [Will Rothhaar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Will%20Rothhaar.png)
@@ -263,6 +264,7 @@
 * [Wood Harris](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wood%20Harris.png)
 * [Woody Allen](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Woody%20Allen.png)
 * [Woody Harrelson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Woody%20Harrelson.png)
+* [Woranuch Bhirombhakdi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Woranuch%20Bhirombhakdi.png)
 * [Wu Chia-Hsiang](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Chia-Hsiang.png)
 * [Wu Jing](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Jing.png)
 * [Wu Jinyan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/W/Images/Wu%20Jinyan.png)

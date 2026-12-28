@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - Z (109 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - Z (110 Images)
 
 * [Zac Efron](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zac%20Efron.png)
 * [Zach Baylin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zach%20Baylin.png)
@@ -105,6 +105,7 @@
 * [Zora Kerova](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zora%20Kerova.png)
 * [Zosia Mamet](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zosia%20Mamet.png)
 * [Zoya Akhtar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zoya%20Akhtar.png)
+* [Zoya Buryak](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zoya%20Buryak.png)
 * [Zoë Bell](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zo%C3%AB%20Bell.png)
 * [Zoë Kravitz](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zo%C3%AB%20Kravitz.png)
 * [Zoë Robins](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/Z/Images/Zo%C3%AB%20Robins.png)

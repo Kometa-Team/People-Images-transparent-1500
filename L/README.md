@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - L (728 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - L (729 Images)
 
 * [L. Q. Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/L.%20Q.%20Jones.png)
 * [L. Scott Caldwell](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/L.%20Scott%20Caldwell.png)
@@ -608,6 +608,7 @@
 * [Lowell Cunningham](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lowell%20Cunningham.png)
 * [Lowell Dean](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lowell%20Dean.png)
 * [Lowell Ganz](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lowell%20Ganz.png)
+* [Lox Pratt](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lox%20Pratt.png)
 * [Loyiso Gola](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Loyiso%20Gola.png)
 * [Loïc Corbery](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lo%C3%AFc%20Corbery.png)
 * [Lu Han](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/L/Images/Lu%20Han.png)

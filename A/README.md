@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - A (1319 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - A (1321 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A%20Martinez.png)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A.%20Edward%20Sutherland.png)
@@ -460,6 +460,7 @@
 * [Alexandria DeBerry](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandria%20DeBerry.png)
 * [Alexandria Rousset](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandria%20Rousset.png)
 * [Alexei Sayle](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexei%20Sayle.png)
+* [Alexej Manvelov](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexej%20Manvelov.png)
 * [Alexi Hawley](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexi%20Hawley.png)
 * [Alexis Bledel](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexis%20Bledel.png)
 * [Alexis Denisof](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexis%20Denisof.png)
@@ -1081,6 +1082,7 @@
 * [April Winchell](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/April%20Winchell.png)
 * [Ara Celi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ara%20Celi.png)
 * [Ara Mina](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Ara%20Mina.png)
+* [Arabella Stanton](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Arabella%20Stanton.png)
 * [Aramis Knight](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Aramis%20Knight.png)
 * [Aran Murphy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Aran%20Murphy.png)
 * [Arata Iura](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Arata%20Iura.png)

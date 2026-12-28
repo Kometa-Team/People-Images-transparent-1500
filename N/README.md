@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - N (443 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - N (444 Images)
 
 * [N. Linguswamy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/N.%20Linguswamy.png)
 * [N.T. Rama Rao Jr.](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/N.T.%20Rama%20Rao%20Jr..png)
@@ -126,6 +126,7 @@
 * [Nattawat Jirochtikul](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nattawat%20Jirochtikul.png)
 * [Natto Wada](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Natto%20Wada.png)
 * [Nava Mau](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nava%20Mau.png)
+* [Naveen Kasturia](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Naveen%20Kasturia.png)
 * [Navid Negahban](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Navid%20Negahban.png)
 * [Navin Chowdhry](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Navin%20Chowdhry.png)
 * [Nawazuddin Siddiqui](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/N/Images/Nawazuddin%20Siddiqui.png)

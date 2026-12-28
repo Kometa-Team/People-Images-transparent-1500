@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - K (816 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - K (818 Images)
 
 * [K Raghavendra Rao](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%20Raghavendra%20Rao.png)
 * [K. S. Ravikumar](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K.%20S.%20Ravikumar.png)
@@ -807,6 +807,8 @@
 * [Kyohei Ishiguro](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Kyohei%20Ishiguro.png)
 * [Kyra Sedgwick](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Kyra%20Sedgwick.png)
 * [Kyung Soo-jin](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Kyung%20Soo-jin.png)
+* [Kyōko Kagawa](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/Ky%C5%8Dko%20Kagawa.png)
+* [Kübra Balcan](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%C3%BCbra%20Balcan.png)
 * [Kıvanç Tatlıtuğ](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%C4%B1van%C3%A7%20Tatl%C4%B1tu%C4%9F.png)
 * [Kō Nakahira](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%C5%8D%20Nakahira.png)
 * [Kōgo Noda](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/K/Images/K%C5%8Dgo%20Noda.png)

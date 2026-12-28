@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - P (600 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - P (601 Images)
 
 * [P. D. James](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/P.%20D.%20James.png)
 * [P.H. Moriarty](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/P.H.%20Moriarty.png)
@@ -264,6 +264,7 @@
 * [Paul Wernick](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paul%20Wernick.png)
 * [Paul Wesley](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paul%20Wesley.png)
 * [Paul Whitsun-Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paul%20Whitsun-Jones.png)
+* [Paul Williams](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paul%20Williams.png)
 * [Paul Wu](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paul%20Wu.png)
 * [Paula Abdul](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paula%20Abdul.png)
 * [Paula Gallego](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/P/Images/Paula%20Gallego.png)
