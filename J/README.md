@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - J (1871 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - J (1872 Images)
 
 * [J'Dvonte](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/J%27Dvonte.png)
 * [J. A. Bayona](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/J.%20A.%20Bayona.png)
@@ -991,6 +991,7 @@
 * [Joe Adler](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Adler.png)
 * [Joe Alaskey](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Alaskey.png)
 * [Joe Alwyn](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Alwyn.png)
+* [Joe Anderson](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Anderson.png)
 * [Joe Anoa'i](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Anoa%27i.png)
 * [Joe Begos](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Begos.png)
 * [Joe Berlinger](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/J/Images/Joe%20Berlinger.png)

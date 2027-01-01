@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - A (1322 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - A (1323 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A%20Martinez.png)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/A.%20Edward%20Sutherland.png)
@@ -437,6 +437,7 @@
 * [Alexander Skarsgård](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexander%20Skarsg%C3%A5rd.png)
 * [Alexandr Rodnyansky](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandr%20Rodnyansky.png)
 * [Alexandra Beaton](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandra%20Beaton.png)
+* [Alexandra Billings](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandra%20Billings.png)
 * [Alexandra Breckenridge](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandra%20Breckenridge.png)
 * [Alexandra Daddario](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandra%20Daddario.png)
 * [Alexandra Daniels](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/A/Images/Alexandra%20Daniels.png)

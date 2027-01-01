@@ -1,4 +1,4 @@
-# Kometa People Images - Transparent 1000x1500 (transparent) - C (968 Images)
+# Kometa People Images - Transparent 1000x1500 (transparent) - C (970 Images)
 
 * [C. Robert Cargill](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/C.%20Robert%20Cargill.png)
 * [C. S. Forester](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/C.%20S.%20Forester.png)
@@ -393,6 +393,7 @@
 * [Chen He](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20He.png)
 * [Chen Heyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20Heyi.png)
 * [Chen Hsin-I](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20Hsin-I.png)
+* [Chen Jingke](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20Jingke.png)
 * [Chen Kaige](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20Kaige.png)
 * [Chen Kuan-Tai](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20Kuan-Tai.png)
 * [Chen Kun](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Chen%20Kun.png)
@@ -889,6 +890,7 @@
 * [Corinne Cléry](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Corinne%20Cl%C3%A9ry.png)
 * [Cormac McCarthy](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Cormac%20McCarthy.png)
 * [Cormac Wibberley](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Cormac%20Wibberley.png)
+* [Cornelius Brandreth](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Cornelius%20Brandreth.png)
 * [Cornell John](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Cornell%20John.png)
 * [Cornell Woolrich](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Cornell%20Woolrich.png)
 * [Cornell Young IV](https://raw.githubusercontent.com/Kometa-Team/People-Images-transparent-1500/main/C/Images/Cornell%20Young%20IV.png)
